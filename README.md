@@ -8,7 +8,7 @@ I build edge AI hardware and health ML. I'm a high school senior (class of 2027)
 
 ### [AgriDefend](https://github.com/nikhilvincentv/crop-stress-detection)
 
-A $205 offline device on a Raspberry Pi that warns farmers about crop stress about 4 days before plants show symptoms. 87% accuracy in real-world testing, running on 4 farms, provisional patent filed. 1st Place at WSSEF 2026.
+A $205 offline device on a Raspberry Pi that warns farmers about crop stress about 4 days before plants show symptoms. 87% accuracy in greenhouse and field tests, running on 4 farms, provisional patent filed. 1st Place at WSSEF 2026.
 
 Paper: [arXiv:2610.34861](https://arxiv.org/abs/2610.34861) · [Project page](https://nikhilvincent.dev/projects/agrisafe-edge-ml)
 
